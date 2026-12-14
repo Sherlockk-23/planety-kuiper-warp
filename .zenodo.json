@@ -1,0 +1,24 @@
+{
+  "title": "Replication Data and Code for: Can an inclined terrestrial 'Planet Y' warp the observed distant Kuiper belt?",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Qin, Zhikai",
+      "affiliation": "Tsinghua University"
+    },
+    {
+      "name": "Li, Yuxuan",
+      "affiliation": "ModelBest Inc."
+    }
+  ],
+  "description": "Open-source hybrid mixed-variable symplectic/IAS15 N-body ensemble drivers (built on REBOUND), exact Gaussian elliptic-integral planetary ring solvers, multi-clone simulation summary tables, and figure reproduction scripts for 'Can an inclined terrestrial Planet Y warp the observed distant Kuiper belt?'.",
+  "keywords": [
+    "Kuiper belt",
+    "trans-Neptunian objects",
+    "celestial mechanics",
+    "secular dynamics",
+    "N-body simulations",
+    "Vera C. Rubin Observatory"
+  ]
+}

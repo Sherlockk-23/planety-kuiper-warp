@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite the accompanying manuscript and Zenodo archive."
+title: "Can an inclined terrestrial 'Planet Y' warp the observed distant Kuiper belt? (Code and Ensemble Data)"
+license: MIT
+repository-code: "https://github.com/Sherlockk-23/planety-kuiper-warp"
+authors:
+  - family-names: "Qin"
+    given-names: "Zhikai"
+    affiliation: "Tsinghua University"
+  - family-names: "Li"
+    given-names: "Yuxuan"
+    affiliation: "ModelBest Inc."
